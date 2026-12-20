@@ -80,7 +80,7 @@ Key highlights:
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
-| [🩸 **Blood Donation Project**](https://github.com/sakariyemohamoud05-source/Blood-Bank-donation-Project) | A project focused on donor registration and blood-donation coordination | Full-stack web development |
+| [🩸 **Blood Bank Donation**](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) | Donor registration and blood donation coordination · [Project site](https://blood-bank-donation-project.vercel.app/) (currently unavailable) | Full-stack web development |
 | [User Register](https://github.com/hafsaZtudIO/User-Register) | Reusable React components, props, and form handling | React, Vite, JavaScript, CSS |
 | [Student Management System](https://github.com/hafsaZtudIO/student-management-system1) | A browser-based student management interface | HTML |
 | [Hotel Booking System](https://github.com/hafsaZtudIO/hotel-booking-system) | Full-stack CRUD, REST APIs, booking validation, conflict prevention, and responsive design | React, Vite, React Router, Node.js, Express, and MongoDB, with optional local JSON storage |
