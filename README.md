@@ -34,7 +34,19 @@ I build thoughtful, accessible full-stack web applications with React, Node.js, 
 - 🤝 Open to collaborating on JavaScript and full-stack web projects
 - 📍 Based In Somaliland
 
-## Featured project
+## Featured projects
+
+### [GaraadAI](https://github.com/hafsaZtudIO/garaad-ai)
+
+I built GaraadAI for students who study in English and Somali. A student can bring in lecture notes, ask a tutor to explain a difficult idea, then turn the same material into a quiz or a deck of flashcards.
+
+`React` · `Django REST Framework` · `SQLite` · `Ollama`
+
+- Run the AI tutor locally and choose its response language independently of the interface.
+- Keep original notes alongside summaries and review missed questions with explanations.
+- Plan study sessions, track focus time and see progress across subjects.
+
+[Explore the project and setup guide](https://github.com/hafsaZtudIO/garaad-ai#readme)
 
 ### [HER VOICE](https://github.com/hafsaZtudIO/Her-Voice)
 
