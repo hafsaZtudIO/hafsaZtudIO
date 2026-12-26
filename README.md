@@ -50,6 +50,8 @@ I built GaraadAI for students who study in English and Somali. A student can bri
 
 ### [HER VOICE](https://github.com/hafsaZtudIO/Her-Voice)
 
+[Open Her Voice](https://hafsa-her-voice.vercel.app/) · Use fictional details only.
+
 A privacy-aware reporting and community-support platform that helps women submit concerns, follow case progress, and communicate with assigned support teams.
 
 `React` · `Vite` · `Node.js` · `Express` · `MongoDB` · `JWT` · `REST APIs`
@@ -80,7 +82,7 @@ Key highlights:
 
 | Project | What it demonstrates | Stack |
 |---|---|---|
-| [🩸 **Blood Bank Donation**](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) | Donor registration and blood donation coordination · [Live Demo](https://hafsa-blood-bank-demo.vercel.app/) with fictional records | Full-stack web development |
+| [🩸 **Blood Bank Donation**](https://github.com/Ahmed-Yasin1/Blood-Bank-donation-Project) | Donor registration and blood donation coordination · [Open app](https://hafsa-blood-bank.vercel.app/) · Use synthetic records only | Full-stack web development |
 | [User Register](https://github.com/hafsaZtudIO/User-Register) | Reusable React components, props, and form handling | React, Vite, JavaScript, CSS |
 | [Student Management System](https://github.com/hafsaZtudIO/student-management-system1) | A browser-based student management interface | HTML |
 | [Hotel Booking System](https://github.com/hafsaZtudIO/hotel-booking-system) | Full-stack CRUD, REST APIs, booking validation, conflict prevention, and responsive design | React, Vite, React Router, Node.js, Express, and MongoDB, with optional local JSON storage |
