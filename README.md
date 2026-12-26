@@ -40,13 +40,13 @@ I build thoughtful, accessible full-stack web applications with React, Node.js, 
 
 I built GaraadAI for students who study in English and Somali. A student can bring in lecture notes, ask a tutor to explain a difficult idea, then turn the same material into a quiz or a deck of flashcards.
 
-`React` · `Django REST Framework` · `SQLite` · `Ollama`
+`React` · `Django REST Framework` · `PostgreSQL` · `Groq`
 
 - Run the AI tutor locally and choose its response language independently of the interface.
 - Keep original notes alongside summaries and review missed questions with explanations.
 - Plan study sessions, track focus time and see progress across subjects.
 
-[Open GaraadAI](https://hafsa-garaad-ai.vercel.app/) · AI tools currently require local Ollama · [Setup guide](https://github.com/hafsaZtudIO/garaad-ai#readme)
+[Open GaraadAI](https://hafsa-garaad-ai.vercel.app/) · Online tutor, summaries, quizzes and flashcards · [Setup guide](https://github.com/hafsaZtudIO/garaad-ai#readme)
 
 ### [HER VOICE](https://github.com/hafsaZtudIO/Her-Voice)
 
