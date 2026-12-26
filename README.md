@@ -46,7 +46,7 @@ I built GaraadAI for students who study in English and Somali. A student can bri
 - Keep original notes alongside summaries and review missed questions with explanations.
 - Plan study sessions, track focus time and see progress across subjects.
 
-[Explore the project and setup guide](https://github.com/hafsaZtudIO/garaad-ai#readme)
+[Open GaraadAI](https://hafsa-garaad-ai.vercel.app/) · AI tools currently require local Ollama · [Setup guide](https://github.com/hafsaZtudIO/garaad-ai#readme)
 
 ### [HER VOICE](https://github.com/hafsaZtudIO/Her-Voice)
 
@@ -61,9 +61,9 @@ Key highlights:
 - Consent-based community publishing with moderation workflows
 - Authentication, validation, ownership checks, rate limiting, and API tests
 
-### [Barwaaqo Electronics](https://github.com/hafsaZtudIO/barwaaqo-electronics-demo)
+### [Barwaaqo Electronics](https://hafsa-barwaaqo.vercel.app/)
 
-A full-stack retail workspace for point of sale, inventory, customer credit, and supplier purchases, with a public demo using fictional browser-local data.
+A full-stack retail workspace for point of sale, inventory, customer credit, and supplier purchases. Access requires a staff account.
 
 `Next.js` · `React` · `Node.js` · `Express` · `Supabase` · `PostgreSQL`
 
@@ -74,7 +74,7 @@ Key highlights:
 - Searchable sales history with date filters, return status, sorting, and pagination
 - Role-based employee access and offline invoice synchronization in the connected shop
 
-[Try the live demo](https://hafsaztudio.github.io/barwaaqo-electronics-demo/) · [Explore the source](https://github.com/hafsaZtudIO/barwaaqo-electronics-demo)
+[Staff sign-in](https://hafsa-barwaaqo.vercel.app/) · [Preview source](https://github.com/hafsaZtudIO/barwaaqo-electronics-demo)
 
 ## More projects
 
